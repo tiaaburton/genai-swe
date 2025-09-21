@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "GenAI SWE"
+version = "0.1.0"
+dependencies = [
+  "google-adk[a2a]",
+  "fastmcp",
+  "uvicorn",
+]
+requires-python = ">=3.11"
+authors = [
+  {name = "Tia Burton"}
+]
+maintainers = [
+  {name = "Tia Burton"}
+]
+description = "Helps SWEs do SWE work."
+readme = "README.md"
+license = "Apache 2.0"
+license-files = ["LICEN[CS]E.*"]
+keywords = ["swe", "genai", "agents"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python"
+]
+
+[project.urls]
+Documentation = "https://readthedocs.org"
+Repository = "https://github.com/tiaaburton/genai-swe.git"
+Changelog = "https://github.com/tiaaburton/genai-swe/main/CHANGELOG.md"
+
+[project.scripts]
+agent-cli = "src:agent"
